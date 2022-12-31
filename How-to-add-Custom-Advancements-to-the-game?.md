@@ -1,5 +1,3 @@
-# How to add Custom Advancements to the game?
-
 The core functionality of the mod is the ability to add Custom Advancements to the game. It's very easy and straight forward. In the following you will learn how to add Custom Advancements to the game.
 
 ***
