@@ -4,4 +4,6 @@ Welcome to the Custom Advancements wiki!
 
 This wiki is still being worked on, if yo have any questions please use the comment section or the Issues tab.
 
-## [How to add Custom Advancements](https://github.com/thedead2/customadvancements/wiki/How-to-add-Custom-Advancements-to-the-game%3F)
+
+
+Please use the sidebar to get to the site you're looking for!
