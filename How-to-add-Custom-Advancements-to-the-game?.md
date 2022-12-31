@@ -5,17 +5,19 @@ The core functionality of the mod is the ability to add Custom Advancements to t
 ***
 
 
-### First Start:
+### On the first start up:
 On the first start up of the game with Custom Advancements installed, the mod creates a folder inside the minecraft directory called "customadvancements". Inside this folder you will find a few '.json' files and another folder called "textures". Inside the "textures" folder you will find a few '.png' files.
 
-<img width="275" alt="Bildschirm­foto 2022-12-26 um 13 36 55" src="https://user-images.githubusercontent.com/62204843/210139320-054752fc-a279-484d-b114-a93489167236.png">
+<img width="818" alt="Screenshot 2022-12-31 at 17 24 14" src="https://user-images.githubusercontent.com/62204843/210149627-01e6e68c-0bf8-4b27-b59b-e4326f9e29d8.png">
+
 
 
 Every '.json' file represents an advancement that gets added to the game by the mod and can be opened and edited using a simple text editor or a code editor like VS Code. Every '.png' file represents a texture that can be used as a background texture for added advancements.
 
 You can either directly edit the created example '.json' files or add new '.json' files to the "customadvancements" folder. For a more structured approach you can also add subfolders to the "customadvancements" folder and add the '.json' files to these subfolders each subfolder representing a new advancements tab.
 
-<img width="295" alt="Bildschirm­foto 2022-12-31 um 12 34 47" src="https://user-images.githubusercontent.com/62204843/210135245-3e48b59b-5d6b-49c9-895a-054d4173fc31.png">
+<img width="818" alt="Screenshot 2022-12-31 at 15 18 29" src="https://user-images.githubusercontent.com/62204843/210149645-2acc6a3b-47fa-415e-9d15-58294e23a3f7.png">
+
 
 
 ***
@@ -24,7 +26,7 @@ You can either directly edit the created example '.json' files or add new '.json
 ### Correct format of the '.json' files:
 In order for the mod to being able to read the '.json' files and create an advancement out of it, the '.json' files needs to have a certain format:
 
-<img width="507" alt="Bildschirm­foto 2022-12-26 um 13 37 36" src="https://user-images.githubusercontent.com/62204843/210135493-471fa480-f0cb-4c0b-95cd-29487a92d03d.png">
+<img width="827" alt="Screenshot 2022-12-31 at 17 21 04" src="https://user-images.githubusercontent.com/62204843/210149666-438454a7-5506-4bd7-abe3-f81b0f12d1ea.png">
 
 
 This example is the automatically created '.json' file called "root", which represents the root advancement in the "Custom Advancements" advancement tab.
@@ -51,7 +53,8 @@ _Make sure to only use '.png' files otherwise the mod will not recognise the tex
 
 Despite using custom background textures you can also use minecrafts internal textures via their resource location, like:
 
-<img width="631" alt="Bildschirm­foto 2022-12-31 um 12 55 04" src="https://user-images.githubusercontent.com/62204843/210136720-214ebeb8-0ae8-4598-b63d-1a5cf9d479d4.png">
+<img width="827" alt="Screenshot 2022-12-31 at 17 20 24" src="https://user-images.githubusercontent.com/62204843/210149701-f8a252d2-f800-4fa2-a2f4-a760ce73ed9c.png">
+
 
 After a restart of your game, this causes the advancement tab to look like this:
 
@@ -62,7 +65,8 @@ After a restart of your game, this causes the advancement tab to look like this:
 ### Adding child advancements:
 For every added advancement which is not a root advancement, the corresponding '.json' file needs to have a "parent" field, which specifies the parent advancement of the added advancement via the resource location of the parent advancement:
 
-<img width="631" alt="Bildschirm­foto 2022-12-31 um 13 31 50" src="https://user-images.githubusercontent.com/62204843/210136850-20fc41dd-590a-4956-93c3-0d59ab6411e8.png">
+<img width="827" alt="Screenshot 2022-12-31 at 17 21 27" src="https://user-images.githubusercontent.com/62204843/210149730-d5dbcfcc-01dc-46ca-8d9e-d851290760d0.png">
+
 
 This is the "example.json" file created by the mod which looks inside the game like this:
 
@@ -81,7 +85,8 @@ if you don't use subfolders.
 
 You are not restricted to only add child advancements to you're custom advancements. You can also add them to an advancement of minecraft:
 
-<img width="631" alt="Bildschirm­foto 2022-12-31 um 13 45 14" src="https://user-images.githubusercontent.com/62204843/210137180-6cde98e7-631c-436b-b58a-43ea26cafca1.png">
+<img width="714" alt="Screenshot 2022-12-31 at 17 20 16" src="https://user-images.githubusercontent.com/62204843/210149768-fb8f3d56-f4e4-472d-b2b6-d063079b0fc8.png">
+
 
 Which looks inside the game like this:
 
