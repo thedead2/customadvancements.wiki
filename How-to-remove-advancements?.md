@@ -27,6 +27,8 @@ In order to remove all advancements from the game just change the value of "noAd
 
 This will remove every advancement from the game including every advancement of every other mod installed.
 
+<img width="966" alt="Screenshot 2023-01-01 at 16 50 51" src="https://user-images.githubusercontent.com/62204843/210177058-c37f3ce2-3468-4b86-aae1-e8995cc1e5d4.png">
+
 ***
 ### How to remove all recipe advancements:
 Minecraft adds for almost every single recipe in the game an advancement. These are hidden from the advancement screen and don't really serve any purpose. They are related to the crafting/ recipe book of minecraft where unlocked recipes are listed. This is how you "learn" recipes with the vanilla recipe book. For example minecraft has 927 advancements, of which 847 are recipe advancements.
@@ -52,7 +54,13 @@ _Please note: Removing an advancement via the blacklist will automatically also 
 
 In this example the root advancements of the story and the adventure tab of minecrafts advancements are blacklisted. This causes every single advancement of the story tab and the adventure tab to not being loaded as they all have the story or adventure root advancement as their parent.
 
+<img width="966" alt="Screenshot 2023-01-01 at 16 56 45" src="https://user-images.githubusercontent.com/62204843/210177118-da77f75b-a7d1-442e-8ab5-9194113a685f.png">
+
 You can add as many advancements to the blacklist as you like.
+
+
+***
+
 
 Inside the config is another option called "blacklistIsWhitelist". Changing this value from "false" to "true" will turn the advancements blacklist into a whitelist. This means that every advancement that is **not** listed inside the "advancementsBlacklist" field, will be removed and only the listed advancements will be loaded by the game.
 
@@ -61,5 +69,8 @@ _Please note: Adding an advancement to the whitelist will automatically also loa
 <img width="889" alt="Screenshot 2023-01-01 at 15 55 35" src="https://user-images.githubusercontent.com/62204843/210176602-7f2e36c7-4eba-433c-9ea9-ab9fb1524c14.png">
 
 You can add as many advancements to the whitelist as you like.
+
+<img width="966" alt="Screenshot 2023-01-01 at 16 57 35" src="https://user-images.githubusercontent.com/62204843/210177143-78fbd3a7-ea31-4122-ae41-da51d168de71.png">
+
 
 _**Important: Every entry inside the blacklist/ whitelist must be surrounded by double quotes and separated with a comma, otherwise your game will crash!**_
