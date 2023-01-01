@@ -12,6 +12,10 @@ On the first start up of the game with Custom Advancements installed, the mod cr
 
 Every '.json' file represents an advancement that gets added to the game by the mod and can be opened and edited using a simple text editor or a code editor like VS Code. Every '.png' file represents a texture that can be used as a background texture for added advancements.
 
+When you load up any world with the mod installed, it creates a simple text document called "resource_locations.txt". Inside this text document you will find every resource location of every registered advancement of the game, including the advancements added by other mods. This is quite useful for adding child advancements or removing advancements.
+
+_A resource location is like a file path used by minecraft to identify objects like textures or advancements._
+
 You can either directly edit the created example '.json' files or add new '.json' files to the "customadvancements" folder. For a more structured approach you can also add subfolders to the "customadvancements" folder and add the '.json' files to these subfolders each subfolder representing a new advancements tab.
 
 <img width="818" alt="Screenshot 2022-12-31 at 15 18 29" src="https://user-images.githubusercontent.com/62204843/210149645-2acc6a3b-47fa-415e-9d15-58294e23a3f7.png">
@@ -39,7 +43,6 @@ For more information about the correct format of advancements please read the co
 ### Editing the background texture of the root advancement:
 As you can see the '.json' file has "background" field. This "background" field specifies a resource location to the background texture used for this roots advancements advancement tab.
 
-_A resource location is like a file path used by minecraft to identify objects like textures or advancements._
 
 The resource location "customadvancements:textures/logo.png" points to the "logo.png" file inside the "textures" subfolder of the "customadvancements" folder.
 
