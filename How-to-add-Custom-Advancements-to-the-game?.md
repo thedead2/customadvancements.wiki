@@ -18,9 +18,7 @@ _A resource location is like a file path used by minecraft to identify objects l
 
 You can either directly edit the created example '.json' files or add new '.json' files to the "customadvancements" folder. For a more structured approach you can also add subfolders to the "customadvancements" folder and add the '.json' files to these subfolders each subfolder representing a new advancements tab.
 
-<img width="818" alt="Screenshot 2022-12-31 at 15 18 29" src="https://user-images.githubusercontent.com/62204843/210149645-2acc6a3b-47fa-415e-9d15-58294e23a3f7.png">
-
-
+<img width="791" alt="Screenshot 2023-01-01 at 15 32 11" src="https://user-images.githubusercontent.com/62204843/210177280-547177fd-f25d-412c-8e93-e8298e13d975.png">
 
 ***
 
