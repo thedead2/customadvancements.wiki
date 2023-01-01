@@ -29,7 +29,7 @@ This will remove every advancement from the game including every advancement of 
 
 ***
 ### How to remove all recipe advancements:
-Minecraft adds for almost every single recipe in the game an advancement. These are hidden from the advancement screen and don't really serve any purpose. They are related to the crafting/ recipe book of minecraft where unlocked recipes are listed. This is how you "learn" recipes with the vanilla recipe book. For example minecraft has around 927 advancements, of which 838 are recipe advancements.
+Minecraft adds for almost every single recipe in the game an advancement. These are hidden from the advancement screen and don't really serve any purpose. They are related to the crafting/ recipe book of minecraft where unlocked recipes are listed. This is how you "learn" recipes with the vanilla recipe book. For example minecraft has 927 advancements, of which 847 are recipe advancements.
 The vanilla datagen providers, which most mods use, generate a recipe advancement for each recipe added by the mod. When many mods are installed, this causes thousands of advancements to be generated which clutter the memory of your computer resulting in a slow running game. Furthermore, all learned (recipe) advancements  have to be synced between the player and the server when logging in. Making the connection take very long.
 
 
