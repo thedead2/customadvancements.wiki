@@ -1,20 +1,16 @@
-The core functionality of the mod is the ability to add Custom Advancements to the game. It's very easy and straight forward. In the following you will learn how to add Custom Advancements to the game.
+The core functionality of the mod is the ability to add Custom Advancements to the game. It's very easy and straight forward.
 
 ***
 
 
-### On the first start up:
-On the first start up of the game with Custom Advancements installed, the mod creates a folder inside the minecraft directory called "customadvancements". Inside this folder you will find a few '.json' files and another folder called "textures". Inside the "textures" folder you will find a few '.png' files.
+### How to get started:
+On the first start up of the game with Custom Advancements installed, the mod creates a folder inside the minecraft directory called "customadvancements" and inside this folder two subfolders called "customadvancements" and "textures". Inside the "customadvancements" folder you will find a few '.json' files. Inside the "textures" folder you will find a few '.png' files.
 
-<img width="818" alt="Screenshot 2022-12-31 at 17 24 14" src="https://user-images.githubusercontent.com/62204843/210149627-01e6e68c-0bf8-4b27-b59b-e4326f9e29d8.png">
-
+<img width="751" alt="Screenshot 2023-01-06 at 13 29 57" src="https://user-images.githubusercontent.com/62204843/211013037-30737e1c-1fa8-4040-a5b2-038d2c9ff00c.png">
 
 
 Every '.json' file represents an advancement that gets added to the game by the mod and can be opened and edited using a simple text editor or a code editor like VS Code. Every '.png' file represents a texture that can be used as a background texture for added advancements.
 
-When you load up any world with the mod installed, it creates a simple text document called "resource_locations.txt". Inside this text document you will find every resource location of every registered advancement of the game, including the advancements added by other mods. This is quite useful for adding child advancements or removing advancements.
-
-_A resource location is like a file path used by minecraft to identify objects like textures or advancements._
 
 You can either directly edit the created example '.json' files or add new '.json' files to the "customadvancements" folder. For a more structured approach you can also add subfolders to the "customadvancements" folder and add the '.json' files to these subfolders each subfolder representing a new advancements tab.
 
