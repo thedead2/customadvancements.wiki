@@ -24,4 +24,4 @@ There can be as many subfolders as you like or even none at all, which results i
 For example for the file "root.json" inside the "story" subfolder inside the "minecraft" folder the corresponding resource location is: `minecraft:story/root`.
 
 ***
-You can edit these advancements as described under 
+You can edit these advancements, as you like, as described under ["How to add Custom Advancements?"](https://github.com/thedead2/customadvancements/wiki/How-to-add-Custom-Advancements-to-the-game%3F)
