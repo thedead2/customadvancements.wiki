@@ -6,7 +6,8 @@ The core functionality of the mod is the ability to add Custom Advancements to t
 ### How to get started:
 You can either directly edit the created example '.json' files or add new '.json' files to the "customadvancements" folder. For a more structured approach you can also add subfolders to the "customadvancements" folder and add the '.json' files to these subfolders each subfolder representing a new advancements tab.
 
-<img width="791" alt="Screenshot 2023-01-01 at 15 32 11" src="https://user-images.githubusercontent.com/62204843/210177280-547177fd-f25d-412c-8e93-e8298e13d975.png">
+<img width="751" alt="Screenshot 2023-01-06 at 13 49 05" src="https://user-images.githubusercontent.com/62204843/211015566-ad2aa4ea-587b-46b9-a9b8-456106d0bb79.png">
+
 
 ***
 
@@ -34,7 +35,7 @@ The resource location "customadvancements:textures/logo.png" points to the "logo
 
 For every texture inside the "textures" subfolder the corresponding resource location is:
 
-**customadvancements:textures/filename.png**
+`customadvancements:textures/filename.png`
 
 _Make sure to only use '.png' files otherwise the mod will not recognise the texture file!_
 
@@ -62,11 +63,11 @@ This is the "example.json" file created by the mod which looks inside the game l
 
 For every advancement added by the mod the corresponding resource location is:
 
-**customadvancements:subfolder/filename**
+`customadvancements:subfolder/filename`
 
 or
 
-**customadvancements:filename**
+`customadvancements:filename`
 
 if you don't use subfolders.
 
