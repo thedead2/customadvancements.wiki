@@ -4,14 +4,6 @@ The core functionality of the mod is the ability to add Custom Advancements to t
 
 
 ### How to get started:
-On the first start up of the game with Custom Advancements installed, the mod creates a folder inside the minecraft directory called "customadvancements" and inside this folder two subfolders called "customadvancements" and "textures". Inside the "customadvancements" folder you will find a few '.json' files. Inside the "textures" folder you will find a few '.png' files.
-
-<img width="751" alt="Screenshot 2023-01-06 at 13 29 57" src="https://user-images.githubusercontent.com/62204843/211013037-30737e1c-1fa8-4040-a5b2-038d2c9ff00c.png">
-
-
-Every '.json' file represents an advancement that gets added to the game by the mod and can be opened and edited using a simple text editor or a code editor like VS Code. Every '.png' file represents a texture that can be used as a background texture for added advancements.
-
-
 You can either directly edit the created example '.json' files or add new '.json' files to the "customadvancements" folder. For a more structured approach you can also add subfolders to the "customadvancements" folder and add the '.json' files to these subfolders each subfolder representing a new advancements tab.
 
 <img width="791" alt="Screenshot 2023-01-01 at 15 32 11" src="https://user-images.githubusercontent.com/62204843/210177280-547177fd-f25d-412c-8e93-e8298e13d975.png">
