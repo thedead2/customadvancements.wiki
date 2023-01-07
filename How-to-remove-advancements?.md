@@ -26,7 +26,7 @@ Minecraft adds for almost every single recipe in the game an advancement. These 
 The vanilla datagen providers, which most mods use, generate a recipe advancement for each recipe added by the mod. When many mods are installed, this causes thousands of advancements to be generated which clutter the memory of your computer resulting in a slow running game. Furthermore, all learned (recipe) advancements  have to be synced between the player and the server when logging in. Making the connection take very long.
 
 
-Removing these recipe advancements is a easy as removing all advancements. In order to remove all recipe advancements from the game just change the value of "noRecipeAdvancements" from "false" to "true", save the config and use the `/customadvancements reload` command or restart your game.
+Removing these recipe advancements is as easy as removing all advancements. In order to remove all recipe advancements from the game just change the value of "noRecipeAdvancements" from "false" to "true", save the config and use the `/customadvancements reload` command or restart your game.
 
 <img width="889" alt="Screenshot 2023-01-01 at 15 55 03" src="https://user-images.githubusercontent.com/62204843/210175555-8f896220-0ec4-46d7-a9c5-8af395040268.png">
 
