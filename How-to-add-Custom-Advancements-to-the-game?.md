@@ -44,7 +44,7 @@ Despite using custom background textures you can also use minecrafts internal te
 <img width="827" alt="Screenshot 2022-12-31 at 17 20 24" src="https://user-images.githubusercontent.com/62204843/210149701-f8a252d2-f800-4fa2-a2f4-a760ce73ed9c.png">
 
 
-After a restart of your game, this causes the advancement tab to look like this:
+After a restart of your game or by reloading through /customadvancements reload`, this causes the advancement tab to look like this:
 
 <img width="966" alt="Bildschirm­foto 2022-12-31 um 12 53 07" src="https://user-images.githubusercontent.com/62204843/210136768-a4612add-c198-4b6b-8603-50cef80733ff.png">
 
@@ -61,7 +61,7 @@ This is the "example.json" file created by the mod which looks inside the game l
 <img width="966" alt="Bildschirm­foto 2022-12-31 um 13 43 56" src="https://user-images.githubusercontent.com/62204843/210137140-a4d01ec9-6b8e-4885-9cae-565a8b804773.png">
 
 
-For every advancement added by the mod the corresponding resource location is:
+For every advancement added to the “customadvancements” subfolder the corresponding resource location is:
 
 `customadvancements:subfolder/filename`
 
