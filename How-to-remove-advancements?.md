@@ -10,7 +10,7 @@ The mod creates a config file inside the "config" folder located inside the mine
 ***
 
 ### How to remove all advancements:
-Removing every single advancement can be useful if you're game runs slowly and you needs a performance boost.
+Removing every single advancement can be useful if you're game runs slowly and you need a performance boost.
 
 In order to remove all advancements from the game just change the value of "noAdvancements" from "false" to "true", safe the config and restart and use the `/customadvancements reload` command or restart your game.
 
