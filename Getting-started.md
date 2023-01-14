@@ -2,8 +2,6 @@
 
 ### Welcome to the Custom Advancements wiki!
 
-This wiki is still being worked on, if you have any questions please use the comment section or the Issues tab.
-
 
 ***
 
@@ -18,7 +16,7 @@ Every '.json' file represents an advancement that gets added to the game by the 
 ***
 
 ### Useful Commands:
-* `/customadvancements reload`: Reloads all data of the mod (advancements, textures & config options). On singleplayer also reloads automatically all resources including the worlds AdvancementList (except 1.19.2). On the server side and in 1.19.2 you have to manually reload all resources by typing in `/reload`.
+* `/customadvancements reload`: Reloads all data of the mod (advancements, textures & config options) and also reloads automatically all resources including the worlds AdvancementList.
 * `/customadvancements generate resource_locations`: Creates a simple text document called "resource_locations.txt" inside the "customadvancements" folder. Inside this text document you will find every resource location of every registered advancement of the game, including the advancements added by other mods. This is quite useful for adding or removing advancements.
 
 _A resource location is like a file path used by minecraft to identify objects like textures or advancements._
