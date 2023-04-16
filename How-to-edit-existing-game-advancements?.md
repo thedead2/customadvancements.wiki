@@ -2,7 +2,7 @@ Another functionality of Custom Advancements is the ability to edit minecrafts i
 
 ***
 ### How to get started:
-In order to edit the existing advancements of minecraft and other mods you must first let the mod generate the corresponding '.json' files for these advancements. Just start your game with the mod installed, load into a world and type in `/customadvancements generate game_advancements`. This will generate all '.json' files for the existing advancements of minecraft and other mods.
+In order to edit the existing advancements of minecraft and other mods you must first let the mod generate the corresponding '.json' files for these advancements. Just start your game with the mod installed, load into a world and type in `/ca generate advancement all`. This will generate all '.json' files for the existing advancements of minecraft and other mods.
 
 You can find the generated files inside the "customadvancements" folder. They are sorted into different subfolders depending on the mod they are associated with. For example the subfolder named "minecraft" contains all minecraft advancements.
 
