@@ -13,7 +13,7 @@ You can either directly edit the created example '.json' files or add new '.json
 
 
 ### Correct format of the '.json' files:
-In order for the mod to being able to read the '.json' files and create an advancement out of it, the '.json' files needs to have a certain format:
+In order for the mod to being able to read the '.json' files and create an advancement out of it, the '.json' files need to have a certain format:
 
 <img width="827" alt="Screenshot 2022-12-31 at 17 21 04" src="https://user-images.githubusercontent.com/62204843/210149666-438454a7-5506-4bd7-abe3-f81b0f12d1ea.png">
 
@@ -31,7 +31,7 @@ For more information about the correct format of advancements please read the co
 As you can see the '.json' file has "background" field. This "background" field specifies a resource location to the background texture used for this roots advancements advancement tab.
 
 
-The resource location "customadvancements:textures/logo.png" points to the "logo.png" file inside the "textures" subfolder of the "customadvancements" folder.
+The resource location "customadvancements:textures/logo.png" points to the "logo.png" file inside the "textures" subfolder of the "data" subfolder inside the "customadvancements" folder.
 
 For every texture inside the "textures" subfolder the corresponding resource location is:
 
