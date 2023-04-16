@@ -12,7 +12,7 @@ The mod creates a config file inside the "config" folder located inside the mine
 ### How to remove all advancements:
 Removing every single advancement can be useful if you're game runs slowly and you need a performance boost.
 
-In order to remove all advancements from the game just change the value of "noAdvancements" from "false" to "true", safe the config and use the `/customadvancements reload` command or restart your game.
+In order to remove all advancements from the game just change the value of "noAdvancements" from "false" to "true", safe the config and use the `/ca reload` command or restart your game.
 
 <img width="889" alt="Screenshot 2023-01-01 at 15 54 50" src="https://user-images.githubusercontent.com/62204843/210175060-cb44f3ab-5fe9-4bc9-9297-b36e27fbeeec.png">
 
@@ -26,7 +26,7 @@ Minecraft adds for almost every single recipe in the game an advancement. These 
 The vanilla datagen providers, which most mods use, generate a recipe advancement for each recipe added by the mod. When many mods are installed, this causes thousands of advancements to be generated which clutter the memory of your computer resulting in a slow running game. Furthermore, all learned (recipe) advancements  have to be synced between the player and the server when logging in. Making the connection take very long.
 
 
-Removing these recipe advancements is as easy as removing all advancements. In order to remove all recipe advancements from the game just change the value of "noRecipeAdvancements" from "false" to "true", save the config and use the `/customadvancements reload` command or restart your game.
+Removing these recipe advancements is as easy as removing all advancements. In order to remove all recipe advancements from the game just change the value of "noRecipeAdvancements" from "false" to "true", save the config and use the `/ca reload` command or restart your game.
 
 <img width="889" alt="Screenshot 2023-01-01 at 15 55 03" src="https://user-images.githubusercontent.com/62204843/210175555-8f896220-0ec4-46d7-a9c5-8af395040268.png">
 
@@ -37,7 +37,7 @@ This will remove all recipe advancements from the game, giving you a great perfo
 ### How to remove certain advancements/ blacklist advancements:
 The last option and the option with the most flexibility to remove advancements is the advancements blacklist.
 
-If you don't like a certain advancement or if a certain advancement causes problems with your game you can add this advancements resource location to the "advancementsBlacklist". Afterwards use the `/customadvancements reload` command or restart your game. This results in this certain advancement to be removed from the game. This works with every single advancement, even those added by other mods.
+If you don't like a certain advancement or if a certain advancement causes problems with your game you can add this advancements resource location to the "advancementsBlacklist". Afterwards use the `/ca reload` command or restart your game. This results in this certain advancement to be removed from the game. This works with every single advancement, even those added by other mods.
 
 _Please note: Removing an advancement via the blacklist will automatically also remove all child advancements of the removed advancement, as they could not be loaded anyways, without their parent advancement being present._
 
@@ -65,7 +65,3 @@ You can add as many advancements to the whitelist as you like.
 
 
 _**Important: Every entry inside the blacklist/ whitelist must be surrounded by double quotes and separated with a comma, otherwise your game will crash!**_
-
-
-***
-If you have used the `/customadvancements generate game_advancements` before and let the mod generate '.json' files for every game advancement, you can also simply delete a '.json' file to remove the corresponding advancement, but it is safer to use the config options to remove advancements!
