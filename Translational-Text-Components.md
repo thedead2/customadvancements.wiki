@@ -21,6 +21,8 @@ It is important to add the "translate" field inside the curly brackets for the t
 To tell the game what the translation key stands for you must specify it:
 Inside the "customadvancements" folder go to the "data" and then the "lang" subdirectory. Inside the "lang" directory there are a few different '.json' files, called e.g. `en_us.json` or `de_de.json`. 
 
+<img width="863" alt="Screenshot 2023-09-19 at 13 56 48" src="https://github.com/thedead2/customadvancements/assets/62204843/5859a6ed-91bd-4343-82ce-92ac06b3415a">
+
 These files represent different languages. The names of the files are defined by the [local code](https://minecraft.fandom.com/wiki/Language) of the corresponding language. For example `en_us.json` is the language file for english (U.S.) and `de_de.json` for german (Germany).
 If you want to add a translation for your advancement for english, open the `en_us.json` file or create it if it doesn't exist. The file should look something like this:
 <img width="1007" alt="Screenshot 2023-09-19 at 13 24 31" src="https://github.com/thedead2/customadvancements/assets/62204843/a2c47075-763f-4641-b9e6-e122f375b2b1">
