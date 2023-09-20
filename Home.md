@@ -19,7 +19,7 @@ Every '.json' file represents an advancement that gets added to the game by the 
 * `/ca reload`: Reloads all data of the mod (advancements, textures, config options, etc.) and also reloads automatically all resources including the worlds AdvancementList.
 * `/ca generate resource_locations`: Creates a simple text document called "resource_locations.txt" inside the "customadvancements" folder. Inside this text document you will find every resource location of every registered advancement of the game, including the advancements added by other mods. This is quite useful for adding or removing advancements.
 
-_A resource location is like a file path used by minecraft to identify objects like textures or advancements._
+_A resource location is like a file path used by minecraft to identify objects like textures or advancements. It must be all lowercase and must only contain characters from `a to z`, `0 to 9` or `/`, `_` and `-`._
 
 * `/ca generate advancement all`: Generates '.json' files for every registered advancement of the game, including the advancements added by other mods.
 * `/ca generate advancement <advancement_id>`: Generates the '.json' file for the specified advancement.
