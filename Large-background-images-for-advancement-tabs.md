@@ -18,11 +18,11 @@ If you don't like that, you can add two additional fields to the `display` secti
 
 _You can determine the aspect ratio of your image by simply dividing the width of the image through the height of the image._
 
-If you calculated correctly and have stated **both** fields (`"shouldBgClip": true` and `"bgRatio": <some_number>`) correctly inside the `display` section of an root advancement ".json" file, the mod will use the height of the advancement screen for the height of the background image and a relative width to the height calculated with the given aspect ratio. This looks in-game like this:
+If you calculated correctly and have stated **both** fields (`shouldBgClip` and `bgRatio`) correctly inside the `display` section of an root advancement ".json" file, the mod will use the width of the advancement screen for the width of the background image and a relative height to the width calculated with the given aspect ratio. This looks in-game like this:
 
 <img width="966" alt="Screenshot 2023-09-26 at 12 30 49" src="https://github.com/thedead2/customadvancements/assets/62204843/1b43c9fa-77c8-4962-84c5-278bab7df489">
 
-As you can see, the background image doesn't get distorted anymore. Instead it gets clipped on the left and right side to fit the width of the advancement screen.
+As you can see, the background image doesn't get distorted anymore. Instead it gets clipped on the top and bottom to fit the height of the advancement screen.
 
 _Important: You have to specify **both** fields (`shouldBgClip` and `bgRatio`) inside the `display` section in order for this to work. If you would only specify the `shouldBgClip` the resulting image would still be distorted, as the mod would simply assume an aspect ratio for the image of 1._
 
