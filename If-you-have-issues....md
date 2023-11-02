@@ -5,7 +5,7 @@ If the game crashes have a look inside the crash-report located at `<minecraft_d
 or this:
 <img width="1711" alt="Screenshot 2023-09-19 at 15 25 37" src="https://github.com/thedead2/customadvancements/assets/62204843/98f70158-14af-4414-8529-48b8cd1f29da">
 
-If your game crashes or you simply don't know what your doing wrong (or the mod is doing wrong) feel free to create a new [issue](https://github.com/thedead2/customadvancements/issues) and reach out for help.
+If your game crashes or you simply don't know what your doing wrong (or the mod is doing wrong) feel free to create a new [issue](https://github.com/thedead2/customadvancements/issues/new/choose) and reach out for help.
 When creating a new issue please provide some info like:
 * what minecraft and mod version are you running
 * what did you do before the crash/ problem
